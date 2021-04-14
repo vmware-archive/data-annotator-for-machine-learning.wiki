@@ -1,6 +1,6 @@
-<strong>Goal</strong>:
+# Goal
 
-In this tutorial, we create a data annotation project to label the comments from the /r/vmware subreddit and a collection of tweets from VMware accounts into 3 sentiment categories (positive, neutral, negative). Specifically:
+In this tutorial, we create a data annotation project to label the comments from the sample IMDB dataset into two sentiment categories (positive, negative). Specifically:
 <ul>
  	<li>Download sample dataset</li>
  	<li>Create an DAML project</li>
@@ -8,20 +8,17 @@ In this tutorial, we create a data annotation project to label the comments from
  	<li>Label 50 data points</li>
  	<li>Track and monitor labeling progress</li>
  	<li>Export and share the labeled dataset</li>
- 	<li>[Optional] Train an InstaML model to predict sentiment for new comments</li>
+ 	<li>[Optional] Train a text classification model to predict sentiment for new comments</li>
 </ul>
 Terminology: data annotation describes the process of labeling data to train machine learning models. Data annotation as a phrase is used interchangeably with data labeling.
 
-<strong>Dataset</strong>:
+# Dataset
 
-Our dataset consists of 5000 text strings which have the following baseline using a basic sentiment service like <a href="https://textblob.readthedocs.io/en/dev/">TextBlob</a>:
+Our dataset consists of 500 text strings which have the following baseline:
 <ul>
- 	<li>average polarity: 0.0748</li>
- 	<li>pos 2076</li>
- 	<li>neg 1118</li>
- 	<li>neutral 1806</li>
+ 	<li>positive 250</li>
+ 	<li>negative 250</li>
 </ul>
-The average polarity describes the overall sentiment as slightly positive (-1 is negative, 0 is neutral, and 1 is positve) when averaged.
 
 Each piece of text is greater than 50 characters in length and includes basic preprocessing to remove ".com" urls.
 
