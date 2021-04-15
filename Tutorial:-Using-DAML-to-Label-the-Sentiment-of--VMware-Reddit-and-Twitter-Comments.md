@@ -24,7 +24,7 @@ Each piece of text is greater than 50 characters in length and includes basic pr
 
 Whether we agree with the average sentiment will depend on how annotators interpret the samples, but this is a good baseline to evaluate.
 
-You can download the data at SOME_LINK
+You can download the [imdb-500.csv](https://github.com/vmware/data-annotator-for-machine-learning/blob/master/docs/tutorial/imdb-500.csv) dataset in the docs folder.
 
 # Using DAML:
 
@@ -48,7 +48,7 @@ Complete the following:
 </li>
  	<li><em>CSV Upload</em>:
 <ul>
- 	<li>Click Upload CSV and choose the imdb-sm.csv file
+ 	<li>Click Upload CSV and choose the imdb-500.csv 
 </ul>
 </li>
  	<li>Enter a name, select Has Header and click OK</li>
@@ -90,7 +90,7 @@ Complete the following:
 </li>
  	<li>Click <strong>Create</strong> to finish setup for your project</li>
 </ul>
-Your will receive a notification of project creation if your email notification is enabled. Additionally, email notifications will be sent to the assignees (your own email included) with a link to annotate on the project.
+If you have enabled email in your app config, your will receive a notification of project creation. Additionally, email notifications will be sent to the assignees (your own email included) with a link to annotate on the project.
 
 ## Annotate Data:
 
@@ -105,7 +105,13 @@ The annotation interface presents the following:
 </ul>
 DAML presents the text string along with buttons for each label. If there are more than 6 choices, DAML will present a drop-down selector.
 
-**INSERT PICTURE**
+&nbsp;
+
+<br />
+<img src="https://github.com/vmware/data-annotator-for-machine-learning/blob/master/docs/tutorial/annotator-screen.png" alt="" width="800"/>
+<br />
+
+&nbsp;
 
 A single click will record the label. You have the option to skip and return to a previous ticket (you can also do this by clicking on a ticket under Progress). Label 50 tickets before going to the next step.
 
