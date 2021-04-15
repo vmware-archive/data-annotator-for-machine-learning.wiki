@@ -108,14 +108,14 @@ DAML presents the text string along with buttons for each label. If there are mo
 &nbsp;
 
 <br />
-<img src="https://github.com/vmware/data-annotator-for-machine-learning/blob/master/docs/tutorial/annotator-screen.png" alt="" width="800"/>
+<img src="https://github.com/vmware/data-annotator-for-machine-learning/blob/master/docs/tutorial/annotator-screen.png" alt="" />
 <br />
 
 &nbsp;
 
 A single click will record the label. You have the option to skip and return to a previous ticket (you can also do this by clicking on a ticket under Progress). Label 50 tickets before going to the next step.
 
-<strong>Managing Your DAML Project:</strong>
+## Managing Your DAML Project:
 
 On the Projects tab, you can perform these actions:
 <ul>
@@ -146,8 +146,13 @@ On the Projects tab, you can perform these actions:
 ## Tracking Project Progress:
 
 DAML aggregates all labels in real time. If you have multiple assigned annotators, you can view project progress by clicking on the project name under the Projects tab.
+&nbsp;
 
-INSERT_PICTURE
+<br />
+<img src="https://github.com/vmware/data-annotator-for-machine-learning/blob/master/docs/tutorial/project-screen.png" alt="" />
+<br />
+
+&nbsp;
 
 You'll see project details, # annotations per user, # annotations per category as well as a table view of all labels.
 
