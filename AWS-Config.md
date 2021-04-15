@@ -1,6 +1,5 @@
-# AWS Config for DAML
 
-If you fresh with AWS. and confuse for some AWS official guideline you can reference below step by step configs with descriptions. 
+If you are new to AWS, you can reference the following step by step configs with descriptions. 
 
 You also can reference the this doc file. as the guideline: [___AWS-step-by-step-config-with-chart.docx___](https://github.com/vmware/data-annotator-for-machine-learning/blob/master/docs/AWS-step-by-step-config-with-chart.docx)
 
