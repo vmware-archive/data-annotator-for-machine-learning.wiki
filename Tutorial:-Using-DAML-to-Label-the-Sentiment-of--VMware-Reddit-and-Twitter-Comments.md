@@ -1,6 +1,6 @@
 # Goal
 
-In this tutorial, we create a data annotation project to label the comments from the sample IMDB dataset into two sentiment categories (positive, negative). Specifically:
+In this tutorial, we create a data annotation project to label the movie reviews from the sample IMDB dataset into two sentiment categories (positive, negative). Specifically:
 <ul>
  	<li>Download sample dataset</li>
  	<li>Create an DAML project</li>
@@ -26,20 +26,21 @@ Whether we agree with the average sentiment will depend on how annotators interp
 
 You can download the data at SOME_LINK
 
-<strong>Using DAML:</strong>
+# Using DAML:
 
-Now that we have the dataset, let's create a new project in DAML. Login at <strong>yourservice.com</strong> and navigate to the <strong>Projects</strong> page.
+Now that we have the dataset, let's create a new project in DAML. Login at <strong>yourservice.com</strong> and navigate to the <strong>Projects</strong> page. Click <strong>Create New Annotation Project</strong>.
 
-Click <strong>Create New Annotation Project</strong> and complete the following:
+## Create New Annotation Project
+Complete the following:
+
 <ul>
  	<li><em>Project Name</em>: My Sentiment Data</li>
  	<li><em>Task Instructions</em>:
 <ul>
- 	<li>"Review each reddit comment carefully and determine the overall sentiment in the 3 categories:
+ 	<li>"Review each comment carefully and determine the overall sentiment in the two categories:
 <ul>
- 	<li>Positive: the comment indicates a positive outcome for the user or VMware</li>
- 	<li>Neutral: the comment indicates a neutral outcome</li>
- 	<li>Negative: the comment indicates a negative outcome for the user or VMware</li>
+ 	<li>Positive: the comment indicates a positive outcome for the movie</li>
+ 	<li>Negative: the comment indicates a negative outcome for the movie</li>
 </ul>
 </li>
  	<li>Skip tickets if you're unsure"</li>
@@ -47,28 +48,27 @@ Click <strong>Create New Annotation Project</strong> and complete the following:
 </li>
  	<li><em>CSV Upload</em>:
 <ul>
- 	<li>Click Upload CSV and choose the sentiment-5000.csv file
+ 	<li>Click Upload CSV and choose the imdb-sm.csv file
 </ul>
 </li>
  	<li>Enter a name, select Has Header and click OK</li>
  	<li>Upload may take up to 30 seconds</li>
- 	<li>A Step 1: Preview CSV tab appears, you can see some text examples</li>
- 	<li>On Step 2: Set Data:
+ 	<li>Step 1: Preview CSV tab appears, you can see some text examples</li>
+ 	<li>Step 2: Set Data:
 <ul>
  	<li>Select "No Labels" from the Labels drop-down</li>
- 	<li>Select "Text" from the checkbox</li>
+ 	<li>Select "Review" from the checkbox</li>
  	<li>Click "SET DATA"</li>
 </ul>
 </li>
 </ul>
 </li>
- 	<li><em>Total Rows</em>: Loop calculates this after removing non-ASCII characters</li>
+ 	<li><em>Total Rows</em>: DAML calculates this after removing non-ASCII characters</li>
  	<li><em>Max Annotations</em>: Limits the # of labels per example. Use 3 for this tutorial.</li>
  	<li><em>Labels</em>: Add the following labels
 <ul>
  	<li>Positive</li>
  	<li>Negative</li>
- 	<li>Neutral</li>
 </ul>
 </li>
  	<li><em>Annotation Question</em>: You can rephrase any annotation question. Enter:
@@ -90,9 +90,9 @@ Click <strong>Create New Annotation Project</strong> and complete the following:
 </li>
  	<li>Click <strong>Create</strong> to finish setup for your project</li>
 </ul>
-Your will receive a notification of project creation. Additionally, email notifications will be sent to the assignees (your own email included) with a link to annotate on the project.
+Your will receive a notification of project creation if your email notification is enabled. Additionally, email notifications will be sent to the assignees (your own email included) with a link to annotate on the project.
 
-<strong>Annotate Data:</strong>
+## Annotate Data:
 
 Now you're ready (and anyone you assigned the project to) to start annotating! Navigate to the <strong>Annotate</strong> tab and click <strong>Start</strong> for your project.
 
@@ -136,7 +136,8 @@ On the Projects tab, you can perform these actions:
 </ul>
 </li>
 </ul>
-<strong>Tracking Project Progress:</strong>
+
+## Tracking Project Progress:
 
 DAML aggregates all labels in real time. If you have multiple assigned annotators, you can view project progress by clicking on the project name under the Projects tab.
 
@@ -144,7 +145,7 @@ INSERT_PICTURE
 
 You'll see project details, # annotations per user, # annotations per category as well as a table view of all labels.
 
-<strong>Exporting Data:</strong>
+## Exporting Data:
 
 When your annotation project is complete or when you're ready to export labelled data for experimentation, you can generate a file for download in the Projects tab. A notification will be sent to your email for large datasets.
 <ul>
