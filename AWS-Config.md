@@ -1,14 +1,14 @@
-# AWS Config for annotaton-service
+# AWS Config for DAML
 
 If you fresh with AWS. and confuse for some AWS official guideline you can reference below step by step configs with descriptions. 
 
-You also can reference the this doc file. as the guideline: [___AWS-step-by-step-config-with-chart.docx___](https://github.com/vmware/data-annotator-for-machine-learning/blob/resources/AWS/AWS-step-by-step-config-with-chart.docx)
+You also can reference the this doc file. as the guideline: [___AWS-step-by-step-config-with-chart.docx___](https://github.com/vmware/data-annotator-for-machine-learning/blob/master/docs/AWS-step-by-step-config-with-chart.docx)
 
 Let's start, fistly you  you need register an account [aws portal signup](https://portal.aws.amazon.com/billing/signup#/start "aws portal signup") . 
 If you already have an account. login directly [aws portal login](https://console.aws.amazon.com/console/home "aws portal login") . 
 
 ------
-_data-annotator-for-machine-learning_ need ___S3, SQS, IAM___ components as dependency. and __we recommend all aws component are in the same region__.
+DAML uses ___S3, SQS, IAM___ components as dependency and __we recommend all aws component are in the same region__.
 
 - __region__
 
