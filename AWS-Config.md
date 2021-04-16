@@ -1,5 +1,5 @@
 
-If you are new to AWS, you can reference the following step by step configs with descriptions. 
+If you are new to AWS, you can reference the following step by step configuration guideline. 
 
 You can also reference this doc file as the guideline: [___AWS-step-by-step-config-with-chart.docx___](https://github.com/vmware/data-annotator-for-machine-learning/blob/master/docs/AWS-step-by-step-config-with-chart.docx)
 
@@ -9,11 +9,11 @@ If you don't have a AWS account, register an account [aws portal signup](https:/
 If you already have an account, login to your account [aws portal login](https://console.aws.amazon.com/console/home "aws portal login") . 
 
 ------
-DAML uses ___S3, SQS, IAM___ components as dependency and __we recommend all aws component are in the same region__.
+DAML uses ___S3, SQS, IAM___ components as dependencies and __we recommend all AWS components are in the same region__.
 
 - __region__
 
-Copy the region from your login portal url or the drop-down box in the upper right corner, and replace the null with string value in _data-annotator-for-machine-learning/annotation-service/config/app-os.js_
+Copy the region from your login portal url or the drop-down box in the upper right corner, and replace the "region" variable value with your region in _data-annotator-for-machine-learning/annotation-service/config/app-os.js_
 
 	region: process.env.REGION || "xxx"
 
@@ -53,12 +53,12 @@ S3 --> Buckets --> click your Bucket name --> Permissions --> Cross-origin resou
 ```
 
 ## 2. SQS
-You also can reference the official guideline from here <https://docs.aws.amazon.com/sqs/index.html>.
+You can reference the official guideline from here <https://docs.aws.amazon.com/sqs/index.html>.
 
 ### 2.1 create queue
 SQS --> Create queue --> 
 
-    selete standard queue
+    select standard queue
     input queue name
     others leave as default value
 
@@ -71,7 +71,7 @@ Replace the sqsUrl with your copied string value
     sqsUrl: process.env.SQS_URL || "xxx"
 
 ## 3. IAM User
-You also can reference the official guideline from here <https://docs.aws.amazon.com/iam/index.html>.
+You can reference the official guideline from here <https://docs.aws.amazon.com/iam/index.html>.
 
 ### 3.1 create Policies
 Policies tab --> Create policy --> JSON --> input the json below
@@ -95,7 +95,7 @@ Policies tab --> Create policy --> JSON --> input the json below
 --> Review Policy  --> input the policy name --> Create policy
 
 ### 3.2 create user
-Users tab --> Add user --> input User Name and tick allow Programmatic access --> Next:Permisions --> Next:Tags --> Next:Review --> Create user --> click __Download.csv__ (important, only have one opportunity to download) save the csv file to your local pc --> Close
+Users tab --> Add user --> input User Name and tick allow Programmatic access --> Next:Permisions --> Next:Tags --> Next:Review --> Create user --> click __Download.csv__ and save the csv file to your local system --> Close
 
 ### 3.3 create Roles
 Roles tab --> Create role --> Another AWS account --> input Account ID(you can see from right above, your name dropdown list, My Account) --> Next: Permissions --> Next:Tags --> Next:Preview --> input Role name --> Create role
@@ -105,7 +105,7 @@ Click User tab --> copy User ARN
 click Roles --> click the Role Name you created just now --> click Trust relationships --> click edit trust relationship --> replace the root user with you copied user role. -->click update Trust Policy
 
 #### 3.3.2 Edit Roles Permissions
-Click Roles --> click Permissions --> click Attach policies --> filter the policies with the name you just created in step1 and tick it  --> click Attach policy
+Click Roles --> click Permissions --> click Attach policies --> filter the policies with the name you just created in step1 and click it  --> click Attach policy
 
 - __accessKeyId,secretAccessKey__
 
@@ -117,7 +117,7 @@ Copy the Access key ID and Secret access key from you download csv file (new_use
 - __s3RoleArn,sqsRoleArn__
 
 Replace the s3RoleArn and sqsRoleArn with string values:
-IAM --> Roles Tab --> the Role you reated in I.step3  --> copy the Role ARN --> replace the null with string value
+IAM --> Roles Tab --> the Role you created in I.step3  --> copy the Role ARN --> replace the null with string value
 
     s3RoleArn: process.env.S3_ROLEARN || "xxx"
     sqsRoleArn: process.env.SQS_ARN || "xxx"
@@ -128,7 +128,7 @@ If you want to use AWS SES as the email service, you can config this settings be
 You also can reference the official guideline from here <https://docs.aws.amazon.com/ses/index.html>.
 
 ### 4.1 Sandbox
-Sandbox is default in SES, that is only send email to verified Email address, both sender and to email address. there are two ways to verify the email address by Domains or By Email Addresses
+Sandbox is default in SES, that is only send email to verified Email address, both sender and to email address. There are two ways to verify the email address: by Domains or by Email Addresses.
 By Domains you can verify all the same type email address.
 By Email Addresses you only can verify one by one.
 
@@ -136,11 +136,11 @@ By Email Addresses you only can verify one by one.
 Production can send to any email address, but need application from AWS Team.
 SES --> Sending Statistics --> Edit your account Details --> input the basic information --> Submit for review
 
-If you just want to run Loop as the demo or just few workmate. sandbox if enough. but if you want to deploy to production for many users to use you need apply production access.anyway, you need a sender address
+If you just want to run DAML with a small group of annotators, sandbox if enough. 
 
 - __sender, enableEmail, useAWSSES [ optional ]__
 
-If you want enable send email function and want to use AWS SES as the email service replace the sender, and change enableEmail to true and change useAWSSES to true
+If you want enable send email function and want to use AWS SES as the email service, replace the sender and change enableEmail to true and change useAWSSES to true:
 
     enableEmail: process.env.ENABLE_EMAIL || true,
     useAWSSES: process.env.USE_AWS_SES || true,
