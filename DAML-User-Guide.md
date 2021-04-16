@@ -160,8 +160,37 @@ You have the option to delete any unused projects.
  	<li>On the <strong>Projects</strong> tab, under the actions column, click the <strong>Delete</strong> icon</li>
  	<li><strong>WARNING</strong>: Deletes are permanent and you must confirm before a deletion takes place.</li>
 </ul>
-Data Management: input and export formats follow best practices to enable seamless integration with ML frameworks. Data is sharable to annotators, project owners as well as service users. Data is uploaded in its original format, extracted for a particular project and retained for N days. At anytime, you can append new datasets to your annotation projects.
+<h4>Project and User Administration</h4>
+Admin level users within DAML can manage all projects just like a Project Owner (this is covered in the Manage Project section) and in addition has control over role-based access control (RBAC). <strong>Note</strong> this tab is only available if you've been assigned an Admin role.
 
-Active Learning: Active learning works with annotators by continuously training and improving an ML model using the most recently annotated data to query annotators to label the data that matter the most, therefore reducing the amount of labeled data to achieve similar accuracies.
+To change a user's role, click the Admin tab
+<ul>
+ 	<li>Select the user from the table and click "Edit"</li>
+ 	<li>Reassign the roles based on the following definitions:
+<ul>
+ 	<li>Annotator: default role for all logged in users</li>
+ 	<li>Project Owner: in addition to being Annotator, provides functionality to create, manage, and delete projects that are self-originated</li>
+ 	<li>Admin: Access to all Project Owner functionality and User management functionality</li>
+</ul>
+</li>
+</ul>
+To delete a user permanently from DAML click the "Delete" icon next to their username under the actions column.
+<h4>Manage Datasets</h4>
+In addition to uploads during project creation, DAML provides a dedicated My Datasets tab. This is useful for large uploads above 500MB and to delete legacy data from the system.
+<h5>To upload a dataset:</h5>
+<ul>
+ 	<li>In the My Datasets tab, click <strong>Upload New Dataset</strong></li>
+ 	<li>Provide the following and click <strong>Okay</strong>:
+<ul>
+ 	<li>Name</li>
+ 	<li>Browse to the file on your local system</li>
+ 	<li>File Format</li>
+ 	<li>Has Header: only displayed if CSV or Tabular is chosen as File Format</li>
+</ul>
+</li>
+</ul>
+To delete a dataset permanently from DAML click the "Delete" icon next to the dataset name under the actions column.
+<h4>Using the DAML REST API</h4>
+DAML provides a set of common APIs to manage your data annotation projects. A swagger UI is available for easy interactivity at your-service.com/api-docs/.
 
-Using the DAML API : DAML provides a set of common APIs to manage your data annotation projects. A swagger UI is available for easy interactivity at /api-docs/. You can easily plug in your favorite ML models as annotators using the APIs.
+All common functionality is supported via the API for CRUD operations with the exception of annotation of logs and CV.
