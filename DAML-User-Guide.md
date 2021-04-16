@@ -82,7 +82,84 @@ In the <strong>Projects</strong> tab, choose click on the name of the project to
 </ul>
 <h4>Manage a Project</h4>
 Project owners can modify existing projects (add or remove data from a project, edit project owners and annotators, and more), export and share data to service users, and have a full view of annotation progress as well as resolve any data conflicts.
-
+<h5>Update project details</h5>
+<ul>
+ 	<li>On the <strong>Projects</strong> tab, under the actions column, choose "<strong>Edit Project</strong>" to see the following options:</li>
+ 	<li><em>Project Name</em></li>
+ 	<li><em>Project Owners</em>
+<ul>
+ 	<li>Add using comma separated emails</li>
+ 	<li>Delete by clicking "X" next to a user's email</li>
+</ul>
+</li>
+ 	<li><em>Annotators</em>
+<ul>
+ 	<li>Add using comma separated emails</li>
+ 	<li>Delete by clicking "X" next to a user's email</li>
+</ul>
+</li>
+ 	<li><em>Labels</em>
+<ul>
+ 	<li>Add new individual labels</li>
+ 	<li>Delete by clicking "X" next to a label
+<ul>
+ 	<li>Note: if a label is already in-use for any entries in your project, it cannot be deleted</li>
+</ul>
+</li>
+</ul>
+</li>
+ 	<li><em>Assignment Logic</em>: choose from Random or Sequential</li>
+</ul>
+<h5>Add Data</h5>
+<ul>
+ 	<li>On the <strong>Projects</strong> tab, under the actions column, click the <b>Append New Entries</b> icon to see the following options:</li>
+ 	<li><em>Quick Add:</em>
+<ul>
+ 	<li>Add individual entries matching the headers of your data
+<ul>
+ 	<li>Note: for Logs or computer vision, you may add individual files matching the required format</li>
+</ul>
+</li>
+</ul>
+</li>
+ 	<li>Bulk Add:
+<ul>
+ 	<li>Upload a CSV or a zip file depending on your project setup
+<ul>
+ 	<li>Note: for CSVs, you must match the same column headers or the file will be rejected</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<h5>Export labeled data</h5>
+<ul>
+ 	<li>On the <strong>Projects</strong> tab, under the actions column, click the "Download Project" icon to see the following options:</li>
+ 	<li><em>Choose an Export format and check if you want all un-labled entries removed:</em>
+<ul>
+ 	<li>Standard: a DAML format suitable for ML tasks
+<ul>
+ 	<li>Note: for NER, Log annotation, and image classification projects, Standard is the only available option</li>
+</ul>
+</li>
+ 	<li>Top: adds a "top" column to the Standard data export based on the number of labels for a specific entry</li>
+ 	<li>Probabilistic: adds the ratio of each label to the overall label count for a specific entry</li>
+</ul>
+</li>
+</ul>
+<h5>Share Dataset</h5>
+You have the option to share any annotated dataset within the service.
+<ul>
+ 	<li>On the <strong>Projects</strong> tab, under the actions column, click the "Share Dataset" icon</li>
+ 	<li>Provide a description of the dataset and click <strong>OK, </strong>the dataset will now be available in the <strong>
+Community Dataset </strong>tab</li>
+</ul>
+<h5>Delete Project</h5>
+You have the option to delete any unused projects.
+<ul>
+ 	<li>On the <strong>Projects</strong> tab, under the actions column, click the <strong>Delete</strong> icon</li>
+ 	<li><strong>WARNING</strong>: Deletes are permanent and you must confirm before a deletion takes place.</li>
+</ul>
 Data Management: input and export formats follow best practices to enable seamless integration with ML frameworks. Data is sharable to annotators, project owners as well as service users. Data is uploaded in its original format, extracted for a particular project and retained for N days. At anytime, you can append new datasets to your annotation projects.
 
 Active Learning: Active learning works with annotators by continuously training and improving an ML model using the most recently annotated data to query annotators to label the data that matter the most, therefore reducing the amount of labeled data to achieve similar accuracies.
