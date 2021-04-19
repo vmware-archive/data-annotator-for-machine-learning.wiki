@@ -1,7 +1,7 @@
 
 If you are new to AWS, you can reference the following step by step configuration guideline. 
 
-You can also reference this doc file as the guideline: [___AWS-step-by-step-config-with-chart.docx___](https://github.com/vmware/data-annotator-for-machine-learning/blob/master/docs/AWS-step-by-step-config-with-chart.docx)
+You can also reference this doc file as the guideline: [___AWS-step-by-step-config-with-chart.docx___](https://github.com/vmware/data-annotator-for-machine-learning/blob/master/docs/AWS-step-by-step-config-with-chart.pdf)
 
 ## Let's start
 
