@@ -161,8 +161,10 @@ You have the option to delete any unused projects.
  	<li><strong>WARNING</strong>: Deletes are permanent and you must confirm before a deletion takes place.</li>
 </ul>
 <h4>Project and User Administration</h4>
-Admin level users within DAML can manage all projects just like a Project Owner (this is covered in the Manage Project section) and in addition has control over role-based access control (RBAC). <strong>Note</strong> this tab is only available if you've been assigned an Admin role.
+<h5>Setup Admin Role</h5>
+Admin level users within DAML can manage all projects just like a Project Owner (this is covered in the Manage Project section) and in addition has control over role-based access control (RBAC). <strong>Note</strong> this tab is only available if you've been assigned an Admin role. To setup the admin users, you need to add admin user's emails in the "adminDefault" field in the [app-os.js](https://github.com/vmware/data-annotator-for-machine-learning/blob/master/annotation-service/config/app-os.js).
 
+<h5>Setup User Role</h5>
 To change a user's role, click the Admin tab
 <ul>
  	<li>Select the user from the table and click "Edit"</li>
