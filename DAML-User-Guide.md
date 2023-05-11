@@ -10,6 +10,7 @@
  	<li>named entity recognition (NER)</li>
  	<li>log classification</li>
  	<li>image classification</li>
+        <li>question answer</li>
 </ul>
 </li>
 </ul>
